@@ -17,19 +17,37 @@ Functionality Checklist:
  
 **Team Standards for Development**
 
-A concise summary of the most important working rules for your team, especially as they apply to development. Should cover:
+The following headers outline our teams agreed-upon standards for CS 46X.
 
-- **Team Communication Standards** - Concise summary of 461 policy. Update if necessary.
+- **Team Communication Standards** 
+- Group communication will take place over Discord.
+- All code changes will be documented in GitHub.
+- Teammates will partcipate in weekly meetings (Mondays @ 5pm)
+- Team members are expected to communicate about any projects delays or issues ASAP.
 
-- **Coding Standards** - Language/style guides, linting, formatting, comments, etc.
+- **Coding Standards** 
+- The emulator will be C++ based.
+- Expected to follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html).
 
-- **Testing Plan & How to Run Tests** - What you test (unit, integration, manual checks), test data, and how to run everything.
+- **Testing Plan & How to Run Tests** 
+- Each major compoenent will have developer-owned unit tests prior to integration.
+- Integration testing will be performed after compoenents are merged.
+- Manual testing will be used to validate UI behavior and input responsiveness.
 
-- **Branching & Release** - Git flow, versioning, tagging, release checklist.
+- **Branching & Release** 
+- Git flow, versioning, tagging, release checklist.
+- Each non-functional or in-progress component will be developed on its own branch and merged when it meets basic functionality.
+- Versioning and tagging will be used to mark stable milestons and releases. 
 
-- **Coding Review** - When and how is code reviewed, using pull-requests, formal review sessions, pair-programming, etc.
+- **Coding Review**
+- Pull requests will be reviewed by another team member prior to integration. 
+- Merge requests for large emulator components will be discussed by the development team before integration.
+- Code reviews can be requested on a case-by-case basis.
 
-- **CI/CD** - Policy and pipeline overview, who builds what and when, what runs where.
+- **CI/CD**
+- This project uses the GitHub Actions CI/CD pipeline to conduct automated testing.
+- Automated tests run on every pull request and main branch merge.
+- Component developers write and maintain tests for their own code.
 
 **Requirements & Scope**
 
