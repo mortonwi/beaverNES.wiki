@@ -63,12 +63,12 @@ The big picture: main parts, how they talk, data flow, key assumptions, and link
 
 **Decision Log (short design notes)**
 
-
-Question: What language should we use?
-Options: Rust, Python, C++
-Decision: C++
-Author: Team
-Reasoning: There are a lot of well documented examples of NES emulators that use C++. If we ever get really stuck, this gives us the ability to explore solutions referencing the same language.
+**10/3/2025**
+- Question: What language should we use?
+- Options: Rust, Python, C++
+- Decision: C++
+- Author: Team
+- Reasoning: There are a lot of well documented examples of NES emulators that use C++. If we ever get really stuck, this gives us the ability to explore solutions referencing the same language.
 
 **Release Plan & Notes (milestones/demos)**
 
