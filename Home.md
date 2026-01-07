@@ -1,7 +1,20 @@
-**Project Overview & Goals**
+**beaverNES Project Overview & Goals**
 
-A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation.
+Original Nintendo Entertainment Systems (NES) and game cartridges degrade over time, making systems increasingly rare and expensive. As hardware continues to fail with age, the ability to play classic NES titles becomes limited. Modern computing platforms lack the support for these legacy systems, preventing players from experiencing original games as intended. 
 
+The beaverNES project proposes the development of a PC-based NES emulator that replicates the behavior of the original NES hardware. The emulator will benefit retro gaming enthusiasts and developers by preserving compatibility with existing NES titles and by providing a reliable platform for playing and preserving classic games on modern systems.
+
+The project is considered successful if the emulator can load and run commercial NES ROMs with accurate CPU, PPU, and APU behavior. The output should be presentable and useable on a modern PC.
+
+Functionality Checklist:
+- [ ] CPU
+- [ ] PPU
+- [ ] APU
+- [ ] UI
+- [ ] ROM Loading
+- [ ] Input Handling
+- [ ] Mapper Support
+ 
 **Team Standards for Development**
 
 A concise summary of the most important working rules for your team, especially as they apply to development. Should cover:
