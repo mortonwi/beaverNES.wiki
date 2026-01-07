@@ -59,16 +59,21 @@ The big picture: main parts, how they talk, data flow, key assumptions, and link
 
 **Developer Setup & Project Conventions**
 
-Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
+[TBD] Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
 
 **Decision Log (short design notes)**
 
-Small entries with: the question, options, the choice, and why (date + owner). Prevents re-hashing old debates and shows your reasoning to graders.
+
+Question: What language should we use?
+Options: Rust, Python, C++
+Decision: C++
+Author: Team
+Reasoning: There are a lot of well documented examples of NES emulators that use C++. If we ever get really stuck, this gives us the ability to explore solutions referencing the same language.
 
 **Release Plan & Notes (milestones/demos)**
 
-For each milestone: what’s new, how to try it, and known issues. Helps you plan demos, communicate change, and track progress over the term.
+[TBD] For each milestone: what’s new, how to try it, and known issues. Helps you plan demos, communicate change, and track progress over the term.
 
 **Handoff, Reflection, and Future Work**
 
-Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
+[TBD] Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
