@@ -1,16 +1,11 @@
-Small entries with: the question, options, the choice, and why (date + owner). Prevents re-hashing old debates and shows your reasoning to graders.
+## beaverNES Decision Log
 
-How do you make decisions?
+This page contains small entries with: the question, options, the choice, and why (date + owner). Prevents re-hashing old debates and shows your reasoning to graders.
 
-Why have you made the decisions you have made?
-
-Why did you choose the tech stack?
-
-Why did you choose the database?
-
-Why did you choose the format?
-
-Why did you choose the framework(s)?
-
-Why did you choose the testing framework(s)?
+**10/3/2025**
+- Question: What language should we use?
+- Options: Rust, Python, C++
+- Decision: C++
+- Author: Team
+- Reasoning: There are a lot of well documented examples of NES emulators that use C++. If we ever get really stuck, this gives us the ability to explore solutions referencing the same language.
 
