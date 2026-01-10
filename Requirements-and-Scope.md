@@ -1,23 +1,37 @@
-Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
+This page outlines the key requirements and scope for the beaverNES project. These requirements are split into two groups: functional and non-functional. As part of the minimally viable product, the functional requirements will be worked on first before the non-functional requirements. 
 
-**Project Scope**
+## Project Requirements
 
-What aspects of the problem does your project solve? What components of your project are being created that apply to the problem? What is currently out of scope but could be added beyond the base product?
+**Functional Requirements**
 
-What are the functional requirements of your project? What are the non-functional requirements of your project?
+- TBD
+- TBD
+- TBD
 
-What are the user stories in your project?
- 
-Ex. As a beginner hiker, I want recommendations that match my fitness level so I can hike safely. (For a hiking recommendation app)
+**Non-Functional Requirements**
 
-What are key metrics needed for your finished project?
+- TBD
+- TBD
+- TBD
 
-Ex. Performance | Page load time >2 seconds
+## User Stories
 
-What are the risks of your project?
+- As a TBD, I want TBD, so that TBD
+- As a TBD, I want TBD, so that TBD
+- As a TBD, I want TBD, so that TBD
 
-Ex. Inaccurate ML Recommendations
-Impact: Users won't trust the product
-Mitigation: Start with algorithmic, standard scoring and then add ML elements
+## Scope
 
-Add links
+The scope objectives are broken into two groups, in-scope (this term) and out-of-scope. 
+
+**In-scope**
+-TBD
+
+**Out-of-scope**
+-TBD
+
+## Risks (High-Level)
+
+**Risks**
+
+-TBD

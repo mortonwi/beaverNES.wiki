@@ -1,5 +1,3 @@
-## beaverNES Decision Log
-
 This page contains small entries with: the question, options, the choice, and why (date + owner). Prevents re-hashing old debates and shows your reasoning to graders.
 
 **10/3/2025**
