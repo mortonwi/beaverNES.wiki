@@ -25,7 +25,7 @@ This section outlines the major components and how they work together.
 
 **Architecture Diagram**
 
-![System Architecture Diagram](../beaverNES.wiki/images/System_Architecture.png)
+![System Architecture Diagram](images/System_Architecture.png)
 
 ## Component Responsibilities
 
