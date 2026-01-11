@@ -14,8 +14,8 @@ The beaverNES team follows the CS 46X communication policy, with the following s
 
 To maintain a consistent and readible code base, the following code standards have been decided for the project:
 
-- Language: C++
-- Style guide: [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
+- Language: C
+- Style guide: [Google C/C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
 - Linting: Writing and static checks should be addressed where practical
 - Commenting: Public interfaces and complex logic must be commented
 
