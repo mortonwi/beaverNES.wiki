@@ -31,11 +31,11 @@ Add quick summaries and action items.
 - Discuss progress on personal development
 - Plan submission for Progress Report #1 (Winter Term)
 
-**Discussion Summary**
+**Discussion Summary**  
 Individual progress on core emulator components appears to be going well. The majority of the CPU implementation appears to have been done. Basic ROM Loading, PPU, and APU systems are being developed and showing good progress.  
 
-**Decisions Made**
+**Decisions Made**  
 William Morton will be the scrum master for the upcoming Progress Report #1 group assignment submission.  
 
-**Action Items**
+**Action Items**  
 All group members need to have their Progress Report #1 parts completed by EOD 1/28/26.  
