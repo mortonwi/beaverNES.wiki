@@ -24,7 +24,7 @@ Add quick summaries and action items.
 - Plan submission for upcoming Discussion Board Post
 - Brief overview of upcoming Sprint Plan
 
-**Discussion Summary**
+**Discussion Summary** 
 Micheal updated the group on his work for the CPU. ROM Loader is in development as well as the PPU. The team made a plan on what should be done by the end of the week.
 
 **Decisions Made**  
