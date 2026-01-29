@@ -1,17 +1,41 @@
+## Purpose:
+
 Add quick summaries and action items.
 
-Create meeting entries.
+- Who were the attendees?
+- What was the type of meeting?
+- What was the agenda?
+- What is a summary of the discussion?
+- What kinds of decisions did you make?
+- What sort of action items came out of the meeting?
 
-What does every meeting entry include?
+## Meeting 1/20/26
 
-Who were the attendees?
+**Attendees**
+- Anjelica Cucchiara
+- Elvis Ardon
+- Michael Angelo Bernadino
 
-What was the type of meeting?
+## Meeting 1/27/26
 
-What was the agenda?
+**Attendees**
+- Anjelica Cucchiara
+- Elvis Ardon
+- Michael Angelo Bernadino
+- William Morton
 
-What is a summary of the discussion?
+**Meeting Type** 
+- Weekly Meeting
 
-What kinds of decisions did you make?
+**Meeting Agenda**
+- Discuss progress on personal development
+- Plan submission for Progress Report #1 (Winter Term)
 
-What sort of action items came out of the meeting?
+**Discussion Summary**
+Individual progress on core emulator components appears to be going well. The majority of the CPU implementation appears to have been done. Basic ROM Loading, PPU, and APU systems are being developed and showing good progress.  
+
+**Decisions Made**
+William Morton will be the scrum master for the upcoming Progress Report #1 group assignment submission.  
+
+**Action Items**
+All group members need to have their Progress Report #1 parts completed by EOD 1/28/26.  
