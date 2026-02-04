@@ -58,3 +58,26 @@ William Morton will be the scrum master for the upcoming Progress Report #1 grou
 
 **Action Items**  
 All group members need to have their Progress Report #1 parts completed by EOD 1/28/26.  
+
+## Meeting 2/3/26
+
+**Attendees**
+- Anjelica Cucchiara
+- Elvis Ardon
+- Michael Angelo Bernadino
+- William Morton
+
+**Meeting Type** 
+- Weekly Meeting
+
+**Meeting Agenda**
+- Discuss progress on personal development
+- Plan submission for Module 5 - Standup Discussion.
+
+**Discussion Summary**  
+
+
+**Decisions Made**  
+ 
+
+**Action Items**  
