@@ -72,12 +72,23 @@ All group members need to have their Progress Report #1 parts completed by EOD 1
 
 **Meeting Agenda**
 - Discuss progress on personal development
-- Plan submission for Module 5 - Standup Discussion.
 
 **Discussion Summary**  
+Individual progress on core emulator components appears to be going well. 
 
+APU implementation has started. Core structs and all sound channels defined and initialized. Basic pulse wave function implemented which currently returns a buffer.
+
+ROM loader successfully loads Mapper 0 titles, verified using Super Mario Bros ROM from reddit.
+
+PPU Implementation has started, more to be worked on.
 
 **Decisions Made**  
- 
+
+No major decisions made.
 
 **Action Items**  
+
+Submit Module 5 Standup Discussion - All
+Look into how CPU feeds into APU - Michael, William
+Continue refining PPU timing and register logic - Elvis
+Expand mapper support - Anjelica
