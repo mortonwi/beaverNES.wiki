@@ -87,5 +87,9 @@ This section outlines the major components and how they work together.
 - Emulation accuracy is prioritized over cycle perfect behavior
 - Emulator runs on modern desktop plateforms with sufficient performance
 
+## Components
+
+
+
 ## Additional Links/Resources
 
