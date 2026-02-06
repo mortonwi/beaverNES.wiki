@@ -3,12 +3,18 @@
 This section documents the NES PPU implementation and research for beaverNES.
 
 ## Sections
-- [PPU Architecture Overview](PPU-Architecture)
-- [PPU Memory Map](PPU-Memory-Map)
-- [PPU Registers ($2000–$2007)](PPU-Registers)
-- [OAM / Sprite Memory](PPU-OAM)
-- [Rendering Pipeline (Current Prototype)](PPU-Rendering)
-- [Known Limitations & TODOs](PPU-TODO)
+## PPU Architecture Overview
+
+## PPU Memory Map
+
+## PPU Registers ($2000–$2007)
+
+## OAM / Sprite Memory
+
+## Current Prototype Behavior
+
+## Limitations and TODOs
+
 
 ## References
 - NESDev PPU Programmer Reference
