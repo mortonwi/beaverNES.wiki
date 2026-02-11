@@ -92,3 +92,30 @@ No major decisions made.
 - Look into how CPU feeds into APU - Michael, William
 - Continue refining PPU timing and register logic - Elvis
 - Expand mapper support - Anjelica
+
+## Meeting 2/10/26
+
+**Attendees**
+- Anjelica Cucchiara
+- Elvis Ardon
+- Michael Angelo Bernadino
+- William Morton
+
+**Meeting Type** 
+- Weekly Meeting
+
+**Meeting Agenda**
+- Discuss progress on personal development
+
+**Discussion Summary**  
+
+
+
+**Decisions Made**  
+
+
+
+**Action Items**  
+
+- Submit Module 6 Standup Discussion - All
+
