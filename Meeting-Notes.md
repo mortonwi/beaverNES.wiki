@@ -106,16 +106,25 @@ No major decisions made.
 
 **Meeting Agenda**
 - Discuss progress on personal development
+- Discuss upcoming priorities
 
 **Discussion Summary**  
-
+- Individual progress on core emulator components appears to be going well. 
+- APU - 4 main delta channels expected to be done by end of week
+- Work continues on UI branch to support audio buffer output
+- PPU demo showcased, some register behavior done, still not complete, hoping to have these done by end of week (~70 should be done), Rendering logic will be tackled after.
+- Triangle and noise channel ticking are to be implemented next, holding off on DMC - more complex
+- Mapper 2 implementation targeted to be finished by end of week along with initial controller input handling
+- Integrating a CPU Validation ROM for CPU testing purposes
+- Finish bus routes based off components address range
 
 
 **Decisions Made**  
 
-
+- UI development to be approached as a shared responsibility. 
 
 **Action Items**  
 
 - Submit Module 6 Standup Discussion - All
+- End of week actions described above :)
 
