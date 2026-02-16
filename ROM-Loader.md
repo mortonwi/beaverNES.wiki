@@ -29,7 +29,7 @@ The ROM loader runs during emulator startup or whenever a new ROM is loaded. If 
 
 - **Format:** iNES
 - **Header Size:** 16 bytes
-- **Supported Mappers: Mapper 0 (NROM), Mapper 2 (UxROM)
+-  Supported Mappers: Mapper 0 (NROM), Mapper 2 (UxROM)
 
 The loader validates the iNES magic string (`"NES" 0x1A`) before continuing.
 
