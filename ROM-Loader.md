@@ -1,8 +1,19 @@
 # ROM Loader
 
-This page documents the ROM loading subsystem for **beaverNES**. The ROM loader is responsible for reading NES game files, validating their format, and preparing cartridge data so that the CPU and PPU can access it correctly.
+This page documents the ROM loading subsystem for **beaverNES**. 
+The ROM loader is responsible for:
 
-At this stage of the project, the ROM loader is fully functional for **Mapper 0 (NROM)** and has been tested using real NES ROMs.
+* Reading NES ROM files (iNES format)
+
+* Validating cartridge metadata
+
+* Allocating PRG and CHR memory
+
+* Creating the correct mapper implementation
+
+* Exposing a clean interface for CPU and PPU memory access
+
+This subsystem is fully functional for Mapper 0 (NROM) and Mapper 2 (UxROM).
 
 ---
 
@@ -18,7 +29,9 @@ The ROM loader runs during emulator startup or whenever a new ROM is loaded. If 
 
 - **Format:** iNES
 - **Header Size:** 16 bytes
-- **Currently Supported Mapper:** Mapper 0 (NROM)
+- **Supported Mappers:
+    *Mapper 0 (NROM)
+    *Mapper 2 (UxROM)
 
 The loader validates the iNES magic string (`"NES" 0x1A`) before continuing.
 
@@ -78,6 +91,27 @@ Mapper 0 (also known as NROM) is the simplest NES mapper and requires no bank sw
 
 This behavior matches original NES hardware and allows early NES titles (e.g., *Super Mario Bros.*) to load correctly.
 
+
+## Mapper 2 (UxROM)
+
+Mapper 2 introduces bank switching
+
+### CPU Address Mapping
+- $8000–$BFFF → Switchable 16 KiB bank
+- $C000–$FFFF → Fixed last 16 KiB bank
+
+### PPU Address Mapping
+- $0000–$1FFF → CHR (ROM or RAM)
+
+Mapper 2 does not bank CHR. 
+Games using Mapper 2 include: 
+- Castlevania
+- Mega Man
+- Ninja Gaiden
+
+Currently, only Castlevania has been tested.
+
+
 ---
 
 ## Cartridge Read Interfaces
@@ -110,10 +144,14 @@ This prevents crashes and makes debugging easier during development.
 
 ## Known Limitations / TODO
 
-- Only Mapper 0 (NROM) is currently supported
-- CHR-RAM support is planned but not yet implemented
-- No write support for PRG/CHR yet (read-only access)
-- Additional mappers will be added in future sprints
+- Only Mapper 0 (NROM) and Mapper 2 (UxROM) are currently supported
+- Mapper 2 bank switching is implemented but not yet fully validated against complex titles
+- No support yet for more advanced mappers (e.g., MMC1 / Mapper 1)
+- No IRQ or advanced mapper hardware features implemented
+- No persistent save RAM support (battery-backed PRG-RAM)
+- Full CPU/PPU integration testing is still in progress
+- Timing accuracy has not yet been verified against hardware test ROMs
+
 
 ---
 
@@ -123,10 +161,22 @@ This prevents crashes and makes debugging easier during development.
 - `rom_loader.c`
 - `cartridge.c`
 - `cartridge.h`
+- `mapper.h`
+- `mapper.c`
+- `mapper_0.c`
+- `mapper_2.c`
 
 ---
 
 ## Status
 
-The ROM loader and Mapper 0 implementation are complete and tested.  
-This subsystem is ready for integration with the CPU and PPU.
+* Mapper 0 fully implemented and tested
+
+* Mapper 2 implemented and bank switching verified
+
+* CHR-RAM support implemented
+
+* Mapper abstraction integrated into cartridge
+
+The subsystem is ready for integration with CPU bus routing and PPU memory access.
+
