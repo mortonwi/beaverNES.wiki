@@ -129,3 +129,36 @@ No major decisions made.
 - End of week actions described above :)
 
 ## Meeting 2/17/26
+
+**Attendees**
+- Anjelica Cucchiara
+- Elvis Ardon
+- Michael Angelo Bernadino
+- William Morton
+
+**Meeting Type** 
+- Weekly Meeting
+
+**Meeting Agenda**
+- Discuss progress on personal development
+- Discuss upcoming priorities
+
+**Discussion Summary** 
+
+- Recording session for Progress Report 2 planned for Thursday by Anjelica
+- Will completed all four basic APU audio channels and has individual + noise tests running. Next step is generating audio output and playing the buffer.
+- Michael successfully loaded nestest.nes through the ROM loader. Next step is integrating his CPU implementation to produce a trace log and compare it against the official nestest log.
+- Elvis expects to finish the PPU by this weekend.
+- Team plans to begin integration work next week.
+
+
+**Decisions Made**  
+
+- Team is interested in presenting at Expo and will look into requirements and deadlines.
+- Input pipeline will start with keyboard input, then expand to controller support.
+
+**Action Items**  
+
+- Progress Report 2 Due Thursday, everyone should add notes by Wednesday
+- Performance Evaluation Survey Due Thursday 
+
