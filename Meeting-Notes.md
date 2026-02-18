@@ -128,3 +128,4 @@ No major decisions made.
 - Submit Module 6 Standup Discussion - All
 - End of week actions described above :)
 
+## Meeting 2/17/26
