@@ -1,4 +1,4 @@
-# 🎮 Keyboard Input & NES Controller Emulation
+# Keyboard Input & NES Controller Emulation
 
 ## Overview
 
