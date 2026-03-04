@@ -179,21 +179,21 @@ No major decisions made.
 
 **Discussion Summary** 
 
-Significant progress on the emulator! It now boots and the title screen displays, though the program still has some instability.
+- Significant progress on the emulator! It now boots and the title screen displays, though the program still has some instability.
 
-Elvis implemented several small but important fixes (include adjustments, minor helper functions) that prevent crashes and allow the emulator to start successfully. GDB debugging was used to diagnose. These changes will be pushed into his branch for the rest of the team to play around with.
+- Elvis implemented several small but important fixes (include adjustments, minor helper functions) that prevent crashes and allow the emulator to start successfully. GDB debugging was used to diagnose. These changes will be pushed into his branch for the rest of the team to play around with.
 
-Scrolling behavior still needs work. Testing with Super Mario Bros. shows that the initial looping scroll is not functioning correctly.
+- Scrolling behavior still needs work. Testing with Super Mario Bros. shows that the initial looping scroll is not functioning correctly.
 
 **Decisions Made**  
 
-Team agrees that the project is roughly above 60–70% complete and should have enough progress to present a solid demo next week.
+- Team agrees that the project is roughly above 60–70% complete and should have enough progress to present a solid demo next week.
 
-Next meeting Sunday @ 5PM
+- Next meeting Sunday @ 5PM
 
 
 **Action Items**  
 
-Scrolling bug will be initially tackled by Elvis, will delegate work to other's if help is needed!
+- Scrolling bug will be initially tackled by Elvis, will delegate work to other's if help is needed!
 
 
