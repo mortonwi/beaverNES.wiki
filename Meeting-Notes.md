@@ -162,3 +162,29 @@ No major decisions made.
 - Progress Report 2 Due Thursday, everyone should add notes by Wednesday
 - Performance Evaluation Survey Due Thursday 
 
+## Meeting 3/3/26
+
+**Attendees**
+- Anjelica Cucchiara
+- Elvis Ardon
+- Michael Angelo Bernadino
+- William Morton
+
+**Meeting Type** 
+- Weekly Meeting
+
+**Meeting Agenda**
+- Discuss progress on personal development
+- Discuss upcoming priorities
+
+**Discussion Summary** 
+
+
+
+**Decisions Made**  
+
+
+**Action Items**  
+
+
+
