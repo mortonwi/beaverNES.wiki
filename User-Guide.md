@@ -1,5 +1,3 @@
-# User Guide
-
 ## Purpose
 This guide is designed to instruct users on the correct way to download, install, and use beaverNES. 
 
@@ -8,10 +6,12 @@ This guide is designed to instruct users on the correct way to download, install
 1. Navigate to the main branch on the source repository ([Link](https://github.com/mortonwi/beaverNES)).
 
 2. Click on the "Releases" tab on the right side of the page. 
+
 ![Releases Location](images/Releases.png)
 *Figure 1: Releases Location on GitHub*
 
 3. Download the latest release for your operating system under the “Assets” tab of a release. 
+
 ![Assets Location](images/Assets.png)
 *Figure 2: Assets Location on GitHub*
 
@@ -32,7 +32,7 @@ beaverNES currently only supports NES ROMs that use either mapper0 or mapper2. O
 
 5. Enjoy emulating NES classics!
 
-![Donkey Kong on beaverNES](images/Game.png)
+![Donkey Kong on beaverNES](images/Game.png) 
 *Figure 3: Donkey Kong Running on beaverNES*
 
 ## Controls
