@@ -76,6 +76,37 @@ The current implementation supports both of the pulse wave channels: Pulse 1 `0x
 
 The switch-case statement handles writes to new values in this range and updates the channel properties accordingly.
 
+**Triangle Wave**
+
+The current implementation supports the single triangle wave channel spanning: `0x4008-0x400B`. This channel contains:  
+- 32-Step Sequencer
+- Linear Counter
+- Timer
+- Length Counter
+
+The switch-case statement handles writes to new values in this range and updates the channel properties accordingly.
+
+**Noise**
+
+The current implementation supports the single noise channel spanning: `0x400C-0x400F`. This channel contains:  
+- LFSR Unit
+- Envelope Unit
+- Timer
+- Length Counter
+
+The switch-case statement handles writes to new values in this range and updates the channel properties accordingly.
+
+**DMC**
+
+The current implementation supports the delta modulation channel spanning: `0x4010-0x4013`. This channel contains:  
+- Shift Register
+- Output Accumulator
+- Sample Buffer
+- Loop/IRQ Unit
+- Timer
+
+The switch-case statement handles writes to new values in this range and updates the channel properties accordingly.
+
 **Special Registers**
 
-There are two special registers in the APU, currently only register `0x4015` is implemented. This register handles enabling and disabling the different audio channels. 
+There are two special registers in the APU, `0x4015` and `0x4017` both of which are implemented. `0x4015` handles reads for the DMC. `0x4017` handles the internal timing with the frame counter.
