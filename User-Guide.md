@@ -32,7 +32,8 @@ beaverNES currently only supports NES ROMs that use either mapper0 or mapper2. O
 
 5. Enjoy emulating NES classics!
 
-![Donkey Kong on beaverNES](images/Game.png) 
+![Donkey Kong on beaverNES](images/Game.png)
+
 *Figure 3: Donkey Kong Running on beaverNES*
 
 ## Controls
