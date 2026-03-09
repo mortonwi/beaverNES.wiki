@@ -1,1 +1,1 @@
-CPU
+CPU (Central Processing Unit)
