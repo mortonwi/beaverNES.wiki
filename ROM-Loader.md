@@ -147,8 +147,6 @@ This prevents crashes and makes debugging easier during development.
 - No support yet for more advanced mappers (e.g., MMC1 / Mapper 1)
 - No IRQ or advanced mapper hardware features implemented
 - No persistent save RAM support (battery-backed PRG-RAM)
-- Full CPU/PPU integration testing is still in progress
-- Timing accuracy has not yet been verified against hardware test ROMs
 
 
 ---
