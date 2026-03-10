@@ -75,6 +75,12 @@ The beaverNES CPU resolves all operands through a single unified function:
 
 `static uint16_t resolve_address(CPU *cpu, Bus *bus, addr_mode_t mode)`
 
+- Calls the correct helper based on cpu->addr_mode
+
+- Updates cpu->absolute_addr or cpu->fetched
+
+- Returns the effective address (if applicable)
+
 This design ensures that all addressing logic is centralized, making instruction handlers simple and consistent.
 
 **Addressing Mode Helpers**
