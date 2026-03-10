@@ -81,16 +81,16 @@ This design ensures that all addressing logic is centralized, making instruction
 
 | Mode      | Helper          | Behavior |
 |-----------|-----------------|----------|
-| Immediate | fetch_immediate | |
-| Accumulator | fetch_accumulator | |
-| Zero Page | fetch_zeropage_addr | |
-| Zero Page, X/Y | fetch_zeropage_x_addr, fetch_zeropage_y_addr | |
-| Absolute | fetch_absolute_addr | |
-| Absolute,X/Y | fetch_absolute_x_addr, fetch_absolute_y_addr| |
-| Indirect | fetch_indirect_addr | |
-| Indirect, X | fetch_indirect_x_addr | |
-| Indirect, Y | fetch_indirect_y_addr | |
-| Relative | fetch_immediate | |
+| Immediate | fetch_immediate | Reads next byte, stores in cpu->fetched |
+| Accumulator | fetch_accumulator | Operand is cpu->A |
+| Zero Page | fetch_zeropage_addr | Reads 8‑bit address, zero‑page wrap |
+| Zero Page, X/Y | fetch_zeropage_x_addr, fetch_zeropage_y_addr | Adds index register, wraps to 0x00–0xFF |
+| Absolute | fetch_absolute_addr | Reads 16‑bit address (lo/hi) |
+| Absolute,X/Y | fetch_absolute_x_addr, fetch_absolute_y_addr| Adds index, sets page_crossed |
+| Indirect | fetch_indirect_addr | Implements 6502 JMP indirect bug |
+| Indirect, X | fetch_indirect_x_addr | Zero‑page pointer + X, then dereference |
+| Indirect, Y | fetch_indirect_y_addr | Dereference pointer, add Y, detect page crossing |
+| Relative | fetch_immediate | Returns signed 8‑bit offset |
 
 ### Instruction Handlers
 
