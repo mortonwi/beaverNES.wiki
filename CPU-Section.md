@@ -21,15 +21,15 @@ Key characteristics of this implementation:
 ### CPU Architecture
 
 **Registers:**
-| Register  | Description |
-|------------|--------------|
-| A     | Accumulator      |
-| X     | Index register X     |
-| Y     | Index register Y     |
-| PC     | Program Counter     |
-| SP    | Stack Pointer      |
-| P    | Status Flags      |
-| cycles    | Global cycle counter     |
+| Register   | Description          |
+|------------|----------------------|
+| A          | Accumulator          |
+| X          | Index register X     |
+| Y          | Index register Y     |
+| PC         | Program Counter      |
+| SP         | Stack Pointer        |
+| P          | Status Flags         |
+| cycles     | Global cycle counter |
 
 **Execution Pipeline:**
 
@@ -79,8 +79,8 @@ This design ensures that all addressing logic is centralized, making instruction
 
 **Addressing Mode Helpers**
 
-| Mode  | Helper | Behavior |
-|-------|--------|----------|
+| Mode      | Helper          | Behavior |
+|-----------|-----------------|----------|
 | Immediate | fetch_immediate | |
 | Accumulator | fetch_accumulator | |
 | Zero Page | fetch_zeropage_addr | |
