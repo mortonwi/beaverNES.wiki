@@ -20,11 +20,16 @@ Key characteristics of this implementation:
   
 ### CPU Architecture
 
-| Left  | Right |
+Registers
+| Register  | Description |
 |------------|--------------|
-| Item A     | Value A      |
-| Item B     | Value B      |
-| Item C     | Value C      |
+| A     | Accumulator      |
+| X     | Index register X     |
+| Y     | Index register Y     |
+| PC     | Program Counter     |
+| SP    | Stack Pointer      |
+| P    | Status Flags      |
+| cycles    | Global cycle counter     |
 
 
 ### Instruction Decoding
