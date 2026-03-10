@@ -81,7 +81,12 @@ This design ensures that all addressing logic is centralized, making instruction
 
 | Mode  | Helper | Behavior |
 |-------|--------|----------|
-| Immediate | fetch_immediate |
+| Immediate | fetch_immediate | |
+| Accumulator | fetch_accumulator | |
+| Immediate | fetch_immediate | |
+| Immediate | fetch_immediate | |
+| Immediate | fetch_immediate | |
+| Immediate | fetch_immediate | |
 
 ### Instruction Handlers
 
