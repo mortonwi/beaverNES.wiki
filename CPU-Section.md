@@ -55,6 +55,20 @@ This ensures correctness and traceability for debugging and nestest alignment.
 
 The opcode table is a 256‑entry array indexed directly by opcode.
 
+The beaverNES CPU uses a table‑driven opcode decoder, where each of the 256 opcodes is represented by a compact struct containing:
+
+- Opcode value (e.g., 0xA9)
+
+- Mnemonic (e.g., "LDA")
+
+- Handler function (e.g., op_lda)
+
+- Addressing mode enum (e.g., AM_IMMEDIATE)
+
+- Base cycle count (e.g., 2)
+
+This design eliminates large switch statements and ensures that decoding, addressing, and execution remain consistent and easy to maintain.
+
 ### Addressing Mode Resolution
 
 ### Instruction Handlers
