@@ -64,5 +64,3 @@ The opcode table is a 256‑entry array indexed directly by opcode.
 ### Bus Integration
 
 ### Testing & Validation
-
-### File Structure
