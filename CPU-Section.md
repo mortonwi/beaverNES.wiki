@@ -20,7 +20,7 @@ Key characteristics of this implementation:
   
 ### CPU Architecture
 
-Registers
+**Registers:**
 | Register  | Description |
 |------------|--------------|
 | A     | Accumulator      |
@@ -31,6 +31,23 @@ Registers
 | P    | Status Flags      |
 | cycles    | Global cycle counter     |
 
+**Execution Pipeline:**
+
+The CPU executes instructions using a deterministic pipeline:
+
+1. Fetch the opcode at PC
+
+2. Decode using the opcode table
+
+3. Resolve addressing mode via resolve_address()
+
+4. Execute the instruction handler
+
+5. Apply cycle penalties (page crossing, branching)
+
+6. Advance to the next instruction
+
+This ensures correctness and traceability for debugging and nestest alignment.
 
 ### Instruction Decoding
 
