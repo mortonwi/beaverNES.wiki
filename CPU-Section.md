@@ -20,6 +20,11 @@ Key characteristics of this implementation:
   
 ### CPU Architecture
 
+| Left  | Right |
+|------------|--------------|
+| Item A     | Value A      |
+| Item B     | Value B      |
+| Item C     | Value C      |
 
 
 ### Instruction Decoding
