@@ -51,6 +51,10 @@ This ensures correctness and traceability for debugging and nestest alignment.
 
 ### Instruction Decoding
 
+**Opcode Table**
+
+The opcode table is a 256‑entry array indexed directly by opcode.
+
 ### Addressing Mode Resolution
 
 ### Instruction Handlers
