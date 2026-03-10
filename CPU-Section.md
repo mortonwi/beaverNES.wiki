@@ -83,10 +83,14 @@ This design ensures that all addressing logic is centralized, making instruction
 |-------|--------|----------|
 | Immediate | fetch_immediate | |
 | Accumulator | fetch_accumulator | |
-| Immediate | fetch_immediate | |
-| Immediate | fetch_immediate | |
-| Immediate | fetch_immediate | |
-| Immediate | fetch_immediate | |
+| Zero Page | fetch_immediate | |
+| Zero Page, X/Y | fetch_immediate | |
+| Absolute | fetch_immediate | |
+| Absolute,X/Y | fetch_immediate | |
+| Indirect | fetch_immediate | |
+| Indirect, X | fetch_immediate | |
+| Indirect, Y | fetch_immediate | |
+| Relative | fetch_immediate | |
 
 ### Instruction Handlers
 
