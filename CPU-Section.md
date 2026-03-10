@@ -8,7 +8,7 @@ Key characteristics of this implementation:
 
 - Fully table‑driven opcode decoding
 
-- Unified addressing mode resolution via resolve_address()
+- Unified addressing mode resolution via 'resolve_address()'
 
 - Cycle‑accurate page‑crossing behavior
 
