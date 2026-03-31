@@ -100,8 +100,41 @@ This design ensures that all addressing logic is centralized, making instruction
 
 ### Instruction Handlers
 
+Instruction handlers in this emulator are fully responsible for executing the entire instruction, including operand resolution, memory access, flag updates, and cycle penalties.
+The CPU step loop only fetches the opcode and sets the addressing mode.
+
+This design keeps cpu_step() extremely small and pushes all instruction‑specific behavior into the handlers.
+
+Every instruction handler must:
+1. Resolve the effective address
+2. Apply page‑crossing penalties
+3. Fetch the operand
+4. Perform the instruction logic
+5. Update flags
+6. Write back to memory (if needed)
+7. Modify PC (for jumps/branches)
+
 ### Status Flags
+
+The CPU maintains the 6502 processor status register P as a single byte, with individual bits representing each flag. Handlers update flags explicitly using set_flag() and the shared helper update_zero_and_negative_flags().
+
 
 ### Bus Integration
 
+The CPU interacts with the NES memory map exclusively through the Bus.
+Handlers never access memory directly, all reads and writes go through:
+
+`bus_read(bus, addr)`
+`bus_write(bus, addr, value)`
+
 ### Testing & Validation
+
+Running the official nestest.nes ROM validates:
+
+- All 151 legal opcodes
+- All addressing modes
+- Page‑crossing timing
+- Branch penalties
+- Stack behavior
+- BRK/RTI/JSR/RTS correctness
+- Interrupt behavior
