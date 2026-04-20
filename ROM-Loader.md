@@ -90,6 +90,51 @@ Mapper 0 (also known as NROM) is the simplest NES mapper and requires no bank sw
 This behavior matches original NES hardware and allows early NES titles (e.g., *Super Mario Bros.*) to load correctly.
 
 
+## Mapper 1 (MMC1)
+
+Mapper 1 (MMC1) introduces more advanced bank switching and uses a serial shift register to control memory mapping.
+
+### CPU Address Mapping
+
+- $6000–$7FFF → PRG-RAM (8 KiB, used for save/work data)  
+- $8000–$FFFF → PRG-ROM (banked)
+
+PRG banking modes are controlled by the MMC1 control register:
+
+- **32 KiB mode**  
+  Entire $8000–$FFFF region is switchable  
+
+- **16 KiB mode (fixed first bank)**  
+  $8000–$BFFF → fixed first bank  
+  $C000–$FFFF → switchable bank  
+
+- **16 KiB mode (fixed last bank)**  
+  $8000–$BFFF → switchable bank  
+  $C000–$FFFF → fixed last bank  
+
+### PPU Address Mapping
+
+- $0000–$1FFF → CHR (ROM or RAM)
+
+CHR banking modes:
+
+- **8 KiB mode** (single bank)  
+- **4 KiB + 4 KiB mode** (two independent banks)  
+
+### Additional Behavior
+
+- Uses a 5-bit shift register for writes  
+- Registers are updated after 5 sequential writes  
+- Supports dynamic mirroring control via the control register  
+- Supports PRG-RAM at $6000–$7FFF  
+
+### Tested Games
+
+- Dr. Mario
+- The Legend of Zelda
+
+
+
 ## Mapper 2 (UxROM)
 
 Mapper 2 introduces bank switching
