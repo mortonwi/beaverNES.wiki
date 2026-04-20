@@ -13,7 +13,7 @@ The ROM loader is responsible for:
 
 * Exposing a clean interface for CPU and PPU memory access
 
-This subsystem is fully functional for Mapper 0 (NROM) and Mapper 2 (UxROM).
+This subsystem is fully functional for Mapper 0 (NROM), Mapper 1 (MMC1), and Mapper 2 (UxROM).
 
 ---
 
@@ -29,7 +29,7 @@ The ROM loader runs during emulator startup or whenever a new ROM is loaded. If 
 
 - **Format:** iNES
 - **Header Size:** 16 bytes
--  Supported Mappers: Mapper 0 (NROM), Mapper 2 (UxROM)
+-  Supported Mappers: Mapper 0 (NROM), Mapper 1 (MMC1), Mapper 2 (UxROM)
 
 The loader validates the iNES magic string (`"NES" 0x1A`) before continuing.
 
