@@ -187,9 +187,7 @@ This prevents crashes and makes debugging easier during development.
 
 ## Known Limitations / TODO
 
-- Only Mapper 0 (NROM) and Mapper 2 (UxROM) are currently supported
 - Mapper 2 bank switching is implemented but not yet fully validated against complex titles
-- No support yet for more advanced mappers (e.g., MMC1 / Mapper 1)
 - No IRQ or advanced mapper hardware features implemented
 - No persistent save RAM support (battery-backed PRG-RAM)
 
@@ -205,6 +203,7 @@ This prevents crashes and makes debugging easier during development.
 - `mapper.h`
 - `mapper.c`
 - `mapper_0.c`
+- `mapper_1.c`
 - `mapper_2.c`
 
 ---
@@ -215,9 +214,9 @@ This prevents crashes and makes debugging easier during development.
 
 * Mapper 2 implemented and bank switching verified
 
+* Mapper 1 implemented
+
 * CHR-RAM support implemented
 
 * Mapper abstraction integrated into cartridge
-
-The subsystem is ready for integration with CPU bus routing and PPU memory access.
 
