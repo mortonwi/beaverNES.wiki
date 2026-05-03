@@ -156,6 +156,8 @@ Currently, only Castlevania has been tested.
 
 
 ---
+
+## Mapper 3 (CNROM)
 Mapper 3 (CNROM) adds simple CHR bank switching while keeping PRG-ROM fixed.  
 This mapper is commonly used in games that require multiple CHR banks for expanded graphics but do not require advanced CPU bank switching.
 
@@ -230,7 +232,7 @@ This prevents crashes and makes debugging easier during development.
 - `mapper_0.c`
 - `mapper_1.c`
 - `mapper_2.c`
-
+- `mapper_3.c`
 ---
 
 ## Status
