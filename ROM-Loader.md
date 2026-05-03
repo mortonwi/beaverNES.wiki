@@ -156,6 +156,28 @@ Currently, only Castlevania has been tested.
 
 
 ---
+Mapper 3 (CNROM) adds simple CHR bank switching while keeping PRG-ROM fixed.  
+This mapper is commonly used in games that require multiple CHR banks for expanded graphics but do not require advanced CPU bank switching.
+
+### CPU Address Mapping
+
+- `$8000–$FFFF` → Fixed PRG-ROM
+- 16 KiB PRG-ROM:
+  - `$8000–$BFFF` mapped directly  
+  - `$C000–$FFFF` mirrors the same 16 KiB  
+- 32 KiB PRG-ROM:
+  - `$8000–$FFFF` mapped directly  
+
+### PPU Address Mapping
+
+- `$0000–$1FFF` → Switchable 8 KiB CHR-ROM bank
+
+### CHR Bank Switching
+
+- CPU writes to `$8000–$FFFF` select the active CHR bank
+- Lower 2 bits (`value & 0x03`) determine which 8 KiB CHR bank is visible to the PPU
+- This allows cartridges to access up to 32 KiB of CHR-ROM
+- PRG-ROM remains fixed and is not switched
 
 ## Cartridge Read Interfaces
 
@@ -172,7 +194,10 @@ The ROM loader exposes helper functions used by the CPU and PPU:
 
 These interfaces isolate mapper logic from the rest of the emulator.
 
----
+### Tested Games
+Battleship
+
+-------------
 
 ## Error Handling
 
